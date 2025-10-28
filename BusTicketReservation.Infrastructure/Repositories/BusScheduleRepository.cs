@@ -14,7 +14,7 @@ public class BusScheduleRepository : Repository<BusSchedule>, IBusScheduleReposi
         return await _context.BusSchedules
             .Include(s => s.Bus)
             .Include(s => s.Route)
-            .Where(s => s.Route.FromCity == from && s.Route.ToCity == to && s.JourneyDate.Date == date.Date)
+            .Where(s => s.Route.FromCity == from && s.Route.ToCity == to )
             .ToListAsync();
     }
 

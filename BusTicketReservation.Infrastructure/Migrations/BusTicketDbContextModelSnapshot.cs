@@ -97,20 +97,128 @@ namespace BusTicketReservation.Infrastructure.Migrations
                     b.HasData(
                         new
                         {
-                            Id = new Guid("55555555-5555-5555-5555-555555555555"),
+                            Id = new Guid("e7819f44-9e63-4627-941b-abfd14991a2f"),
                             ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
                             BusId = new Guid("11111111-1111-1111-1111-111111111111"),
                             DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
-                            JourneyDate = new DateTime(2025, 10, 27, 0, 0, 0, 0, DateTimeKind.Utc),
+                            JourneyDate = new DateTime(2025, 10, 28, 0, 0, 0, 0, DateTimeKind.Utc),
                             RouteId = new Guid("33333333-3333-3333-3333-333333333333")
                         },
                         new
                         {
-                            Id = new Guid("66666666-6666-6666-6666-666666666666"),
+                            Id = new Guid("6d3fc7b9-7b0d-463d-b711-61f6b1e353b9"),
                             ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
                             BusId = new Guid("22222222-2222-2222-2222-222222222222"),
                             DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
-                            JourneyDate = new DateTime(2025, 10, 27, 0, 0, 0, 0, DateTimeKind.Utc),
+                            JourneyDate = new DateTime(2025, 10, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("cd9b5037-4e14-420b-a844-b720b8132420"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 29, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("fc4da9a2-2175-489c-8ce0-e69a3a7f6313"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 29, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("b329807e-515c-4711-ae4e-37dfeaf5a6e3"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 30, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("55110fae-4d52-4bd3-8be9-f0417c862a11"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 30, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("f938eae3-381d-4ee2-8253-7106409f7616"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 31, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("8a84ae5e-590a-4b0a-a6fc-30f6b0f077ec"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 10, 31, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("4d57d387-3c57-4409-aab0-e752635a4b82"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("56987114-6df7-442a-a4ba-7f10f4a0e2b5"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("301766c6-80a0-4e10-8e8a-8512d8514cd1"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 2, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("18252058-a815-4fdf-8650-5a28bd5073ab"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 2, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("44444444-4444-4444-4444-444444444444")
+                        },
+                        new
+                        {
+                            Id = new Guid("58c5854e-9f11-4fa7-a440-2464faa24df6"),
+                            ArrivalTime = new TimeSpan(0, 14, 0, 0, 0),
+                            BusId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            DepartureTime = new TimeSpan(0, 8, 0, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 3, 0, 0, 0, 0, DateTimeKind.Utc),
+                            RouteId = new Guid("33333333-3333-3333-3333-333333333333")
+                        },
+                        new
+                        {
+                            Id = new Guid("ce39e00f-a05e-404e-87b4-9e51d55912b5"),
+                            ArrivalTime = new TimeSpan(0, 14, 30, 0, 0),
+                            BusId = new Guid("22222222-2222-2222-2222-222222222222"),
+                            DepartureTime = new TimeSpan(0, 9, 30, 0, 0),
+                            JourneyDate = new DateTime(2025, 11, 3, 0, 0, 0, 0, DateTimeKind.Utc),
                             RouteId = new Guid("44444444-4444-4444-4444-444444444444")
                         });
                 });

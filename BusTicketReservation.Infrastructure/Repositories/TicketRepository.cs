@@ -16,7 +16,8 @@ public class TicketRepository : Repository<Ticket>, ITicketRepository
 
     public async Task<bool> IsSeatBookedAsync(Guid scheduleId, Guid seatId)
     {
-        return await _context.Tickets
+        var res = await _context.Tickets
             .AnyAsync(t => t.BusScheduleId == scheduleId && t.SeatId == seatId && t.Status != SeatStatus.Available);
+        return res;
     }
 }

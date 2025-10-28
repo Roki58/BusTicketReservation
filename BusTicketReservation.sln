@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178 d17.12
+VisualStudioVersion = 17.12.35707.178
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusTicketReservation", "BusTicketReservation\BusTicketReservation.csproj", "{FE5D2DB1-895D-4C80-B213-779549BB2F14}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusTicketReservation.Application.Contracts", "BusTicketReservation.Application.Contracts\BusTicketReservation.Application.Contracts.csproj", "{E1AA2174-3D5B-42D6-ABA4-93C35AB5A2D7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusTicketReservation.Infrastructure", "BusTicketReservation.Infrastructure\BusTicketReservation.Infrastructure.csproj", "{45F04DDF-5054-4A20-9FD9-1758403AA2FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusTicketReservation.Tests", "BusTicketReservation.Tests\BusTicketReservation.Tests.csproj", "{46D2BFB6-0927-42E8-9C03-64732A026311}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{45F04DDF-5054-4A20-9FD9-1758403AA2FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{45F04DDF-5054-4A20-9FD9-1758403AA2FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{45F04DDF-5054-4A20-9FD9-1758403AA2FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46D2BFB6-0927-42E8-9C03-64732A026311}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46D2BFB6-0927-42E8-9C03-64732A026311}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46D2BFB6-0927-42E8-9C03-64732A026311}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46D2BFB6-0927-42E8-9C03-64732A026311}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
